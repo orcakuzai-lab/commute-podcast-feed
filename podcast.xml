@@ -11,6 +11,23 @@
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <itunes:image href="https://orcakuzai-lab.github.io/commute-podcast-feed/cover.png"/>
     <item>
+      <title>🎧 🌆 通勤播客｜2026-12-21 晚间通勤版（09:46）</title>
+      <guid isPermaLink="false">ep-2026-12-21-evening</guid>
+      <pubDate>Mon, 21 Dec 2026 21:22:41 +0800</pubDate>
+      <description>- **本期核心主线**：2026年四巨头7300亿美元AI Capex的“ROI临界点”与自由现金流（FCF）挤压生死博弈——AI基建是通向AGI的护城河，还是重资产化的价值陷阱？
+- **高密度节目要点**：
+  1. **Ace (Money or Life)** 提出“解构重估”：除NVDA外，四大巨头正被7300亿Capex吞噬FCF，AMZN Q3 FCF暴跌17.3%，巨头估值模型正从“轻资产成长股”向“重资产公用事业股”切换。
+  2. **Michael Burry (Scion)** 的“泡沫警告”印证：搜索广告基本盘遭AI分流，GOOGL份额跌至46.37%，而META靠AI算法逆势升至35.65%，但Reality Labs仍在失血，Capex转化为FCF的效率极低。
+  3. **未上市双星ARR大逆转**：Anthropic ARR达810亿美元反超OpenAI（500亿），AMZN（持股19.2%）和GOOGL（持股9.8%）的“影子资产”估值面临重估，成为掩盖主业疲软的遮羞布。
+  4. **段永平/伯克希尔视角下的“避风港”**：MSFT Azure贡献1/3营收，深度绑定OpenAI（24%股权），企业级SaaS+云变现最稳健，其强大的自由现金流创造能力使其成为资金防御首选。
+  5. **Tom Lee (Fundstrat)** 看多TSLA逻辑：TSLA大涨4.6%，FSD V13及Robotaxi商业化落地数据超预期，市场开始将其从“汽车制造商”重新定价为“AI物理世界终端”。
+  6. **MU大跌6.22%的警示**：存储芯片周期见顶担忧叠加AI算力边际需求验证，HBM3E产能过剩隐忧显现，半导体内部出现剧烈的“高低切”与去伪存真。
+- **本期核心标的**：NVDA, MSFT, GOOGL, META, AMZN, MU, TSLA, AAPL</description>
+      <enclosure url="https://github.com/orcakuzai-lab/commute-podcast-feed/releases/download/ep-2026-12-21-evening/commute_2026-12-21_evening.mp3" length="4691372" type="audio/mpeg"/>
+      <itunes:duration>586</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>🎧 🌅 通勤播客｜2026-12-21 早间通勤版（10:43）</title>
       <guid isPermaLink="false">ep-2026-12-21-morning</guid>
       <pubDate>Mon, 21 Dec 2026 18:39:53 +0800</pubDate>
@@ -25,23 +42,6 @@
 - **本期核心标的**：MSFT, GOOGL, META, AMZN, NVDA, MU, TSLA, AAPL</description>
       <enclosure url="https://github.com/orcakuzai-lab/commute-podcast-feed/releases/download/ep-2026-12-21-morning/commute_2026-12-21_morning.mp3" length="5147948" type="audio/mpeg"/>
       <itunes:duration>643</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>🎧 🌆 通勤播客｜2026-12-21 晚间通勤版（04:54）</title>
-      <guid isPermaLink="false">ep-2026-12-21-evening</guid>
-      <pubDate>Mon, 21 Dec 2026 18:24:58 +0800</pubDate>
-      <description>- **本期核心主线**：7300亿美元 AI 资本开支（Capex）无底洞正在吞噬科技巨头自由现金流（FCF），市场被迫将“轻资产成长股”残酷重估为“重资产周期股”。
-- **节目要点**：
-  1. **Ace (Money or Life)** 抛出重磅解构：2026年四大科技巨头 Capex 预计飙升至 7300 亿美元，直接导致 FCF 恶化（如 Amazon FCF 同比 -17.3%），传统“七姐妹”投资逻辑需 180 度大转弯。
-  2. **解构 META 与 GOOGL 的“虚假繁荣”**：META 广告份额虽升至 35.65%，但 Reality Labs 累计巨亏 150 亿美元；GOOGL 搜索份额被 AI 蚕食降至 46.37%，核心“奶酪”面临 ChatGPT 等根本性分流。
-  3. **MSFT 成为唯一“避风港”**：Azure 贡献 1/3 营收，深度绑定 OpenAI，企业级变现逻辑最顺，被 Ace 评为“偏多/稳健”，是巨头中唯一能跑通 Capex 到 FCF 闭环的标的。
-  4. **双子星暗战白热化**：Anthropic ARR 达 810 亿美元反超 OpenAI (500 亿)，AMZN (持股 19.2%) 与 MSFT (持股 24%) 在底层 AI 资产上的股权博弈与云绑定进入深水区。
-  5. **盘面异动警示**：大盘与 TSLA (+4.6%) 狂欢背后，半导体内部剧烈分化，MU 暴跌 6.22%，暗示传统存储周期见顶，资金向核心算力 (NVDA +2.5%) 极度集中。
-  6. **宏观底层逻辑重构**：AI 革命带来“智力过剩、算力短缺”，传统人口红利消退，投资必须从“买赛道预期”转向“买真实现金流”。
-- **本期核心标的**：META, GOOGL, AMZN, MSFT, NVDA, MU, TSLA, ANTHROPIC (一级/影子股)</description>
-      <enclosure url="https://github.com/orcakuzai-lab/commute-podcast-feed/releases/download/ep-2026-12-21-evening/commute_2026-12-21_evening.mp3" length="2359916" type="audio/mpeg"/>
-      <itunes:duration>294</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
