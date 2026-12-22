@@ -1,5 +1,16 @@
 [
   {
+    "guid": "ep-2026-12-22-morning",
+    "title": "🎧 🌅 通勤播客｜2026-12-22 早间通勤版（08:37）",
+    "pub_date": "Tue, 22 Dec 2026 10:19:45 +0800",
+    "date_bj": "2026-12-22 10:19",
+    "mp3_url": "https://github.com/orcakuzai-lab/commute-podcast-feed/releases/download/ep-2026-12-22-morning/commute_2026-12-22_morning.mp3",
+    "size": 4138220,
+    "duration_sec": 517,
+    "duration_str": "08:37",
+    "notes": "- **本期核心主线**：AI推理成本断崖式下降（降本70%+）引发的“效率通缩”担忧 vs 算力需求指数级爆发验证的“杰文斯悖论”，在10Y美债破5%宏观压制下的估值生死博弈。\n- **高密度节目要点**：\n  1. **Jeremy Lefebvre** 强调年底税损收割导致实体零售极弱，但大科技（Meta/Amazon）强者恒强，住房链迎多年牛市，消费与科技呈现极致割裂。\n  2. **摩根士丹利 Joseph** 与 **Tom Lee** 力挺“杰文斯悖论”，Anthropic Agent支出暴增100倍证明AI从“工具”变“员工”，算力需求是无底洞，成本下降将激发长尾需求爆发。\n  3. **高盛 Peter Oppenheimer** 与 **Serenity** 警告“效率通缩”风险，OpenAI/Google推理成本骤降70%+可能直接削减硬件采购量，叠加10Y破5%对高估值成长股形成DCF分母端绞杀。\n  4. 深度拆解 **OpenAI Voyager (GPT-Ada)** 与 **Anthropic** 最新论文：AI自主设计芯片与内核优化，AMD MI355X 性价比逆袭 NVDA GB300，CUDA护城河与硬件出货量逻辑受审视。\n  5. 宏观暗雷：特朗普施压美联储叠加10Y美债破5.011%，圣诞短周流动性枯竭，VIX虽低但期权Gamma挤压减弱，警惕无量闪崩。\n  6. 消费端冰火两重天：**Guggenheim 的 Siméon Siegel** 指出零售“客流为王”，Lululemon/Nike 基本面恶化遭税损收割，与科技巨头形成鲜明对比。\n- **本期核心标的**：NVDA, GOOG, AMZN, AMD, TQQQ, QQQ, SNPS"
+  },
+  {
     "guid": "ep-2026-12-21-evening",
     "title": "🎧 🌆 通勤播客｜2026-12-21 晚间通勤版（09:46）",
     "pub_date": "Mon, 21 Dec 2026 21:22:41 +0800",
