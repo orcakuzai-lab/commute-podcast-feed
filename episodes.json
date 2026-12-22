@@ -1,5 +1,16 @@
 [
   {
+    "guid": "ep-2026-12-22-evening",
+    "title": "算力利润池从参数竞赛向物理层交付迁移｜12/22 晚间",
+    "pub_date": "Tue, 22 Dec 2026 16:22:28 +0800",
+    "date_bj": "2026-12-22 16:22",
+    "mp3_url": "https://github.com/orcakuzai-lab/commute-podcast-feed/releases/download/ep-2026-12-22-evening/commute_2026-12-22_evening.mp3",
+    "size": 6632300,
+    "duration_sec": 828,
+    "duration_str": "13:48",
+    "notes": "- **本期核心主线**：在算力需求爆发与巨头自由现金流承压的双重约束下，产业链利润池正从“模型参数竞赛”向掌握物理基础设施定价权的“物理层交付能力”剧烈迁移。\n- **节目要点**：\n  1. Anthropic官方论文证实AL4阶段实质落地，内部AI Agent支出暴增百倍且代码产出达四年均值150倍，揭示数据中心东西向流量激增与功耗陡峭化的物理代价。\n  2. Guggenheim分析师Siméon Siegel以LULU单店客流跌破2019年均值63%的实地数据，佐证AI推荐系统对用户心智的分流及实体零售利润池枯竭。\n  3. SemiAnalysis推演OpenAI自研芯片Jalapeño在AgentX测试中每瓦性能达英伟达Vera Rubin架构17倍，印证算力瓶颈正从绝对堆叠转向极致能效比。\n  4. YouTube博主Ace拆解四大科技巨头现金流真相，指出Meta与Google自由现金流被天量Capex吞噬，而微软靠Azure企业级变现稳住阵脚。\n  5. X平台博主Beth Kindig明确点名2027年AI网络交换与CoWoS先进封装为核心卡脖子节点，强调掌握底层指令集与交换芯片的公司将攫取最厚利润。\n  6. 宏观配置分歧剧烈，Lyn Alden看多比特币以对冲法币贬值，而Tom Lee旗下以太坊金库公司在达成5%总供应量持仓目标后停止买入。\n- **本期核心标的**：AVGO、TSM、VST、QQQ、XHB、LULU"
+  },
+  {
     "guid": "ep-2026-12-22-morning",
     "title": "AI 推理降本 70% 与美债破 5%：效率通缩还是杰文斯悖论？｜12/22 早间",
     "pub_date": "Tue, 22 Dec 2026 10:19:45 +0800",
