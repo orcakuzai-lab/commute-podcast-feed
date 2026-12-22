@@ -4,14 +4,14 @@
     <title>AI 与美股通勤早晚报</title>
     <link>https://orcakuzai-lab.github.io/commute-podcast-feed/</link>
     <atom:link href="https://orcakuzai-lab.github.io/commute-podcast-feed/podcast.xml" rel="self" type="application/rss+xml"/>
-    <description>每日早晚两期（工作日 09:10 / 20:10 推送，适配 09:30 / 20:30 收听）NotebookLM 风格双人财经科技播客：美股/A股趋势、YouTube 与 X 顶流观点交锋、AI 前沿论文深度拆解。</description>
+    <description>工作日早晚两期（09:30 / 20:30 前送达）NotebookLM 风格双人财经科技播客：美股/A股趋势、YouTube 与 X 顶流观点交锋、AI 前沿论文深度拆解。</description>
     <language>zh-cn</language>
     <itunes:author>阿远 &amp; 小夏</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
-    <itunes:image href="https://orcakuzai-lab.github.io/commute-podcast-feed/cover.png"/>
+    <itunes:image href="https://orcakuzai-lab.github.io/commute-podcast-feed/cover_v2.png"/>
     <item>
-      <title>🎧 🌅 通勤播客｜2026-12-22 早间通勤版（08:37）</title>
+      <title>AI 推理降本 70% 与美债破 5%：效率通缩还是杰文斯悖论？｜12/22 早间</title>
       <guid isPermaLink="false">ep-2026-12-22-morning</guid>
       <pubDate>Tue, 22 Dec 2026 10:19:45 +0800</pubDate>
       <description>- **本期核心主线**：AI推理成本断崖式下降（降本70%+）引发的“效率通缩”担忧 vs 算力需求指数级爆发验证的“杰文斯悖论”，在10Y美债破5%宏观压制下的估值生死博弈。
@@ -28,7 +28,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>🎧 🌆 通勤播客｜2026-12-21 晚间通勤版（09:46）</title>
+      <title>四巨头 7300 亿 AI 资本开支生死局：护城河还是现金流陷阱？｜12/21 晚间</title>
       <guid isPermaLink="false">ep-2026-12-21-evening</guid>
       <pubDate>Mon, 21 Dec 2026 21:22:41 +0800</pubDate>
       <description>- **本期核心主线**：2026年四巨头7300亿美元AI Capex的“ROI临界点”与自由现金流（FCF）挤压生死博弈——AI基建是通向AGI的护城河，还是重资产化的价值陷阱？
@@ -45,7 +45,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>🎧 🌅 通勤播客｜2026-12-21 早间通勤版（10:43）</title>
+      <title>Anthropic 反超 OpenAI 与搜索广告分流：科技巨头估值重构｜12/21 早间</title>
       <guid isPermaLink="false">ep-2026-12-21-morning</guid>
       <pubDate>Mon, 21 Dec 2026 18:39:53 +0800</pubDate>
       <description>- **本期核心主线**：7300亿美元 AI 资本开支的“利润黑洞”与搜索/广告基本盘的“AI 替代”双重绞杀，引发市场对除微软外三大科技巨头（Meta/Google/Amazon）估值逻辑的彻底重构。
