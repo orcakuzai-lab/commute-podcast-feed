@@ -4,35 +4,21 @@
     <title>AI 与美股通勤早晚报</title>
     <link>https://orcakuzai-lab.github.io/commute-podcast-feed/</link>
     <atom:link href="https://orcakuzai-lab.github.io/commute-podcast-feed/podcast.xml" rel="self" type="application/rss+xml"/>
-    <description>工作日早晚两期（09:30 / 20:30 前送达）NotebookLM 风格双人财经科技播客：美股/A股趋势、YouTube 与 X 顶流观点交锋、AI 前沿论文深度拆解。</description>
+    <description>工作日早晚两期（09:30 / 20:30 前送达）全球宏观大类资产跷跷板、美股与 AI 七层蛋糕深度投研、亚太 A 股与日韩联动双人播客。</description>
     <language>zh-cn</language>
     <itunes:author>阿远 &amp; 小夏</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <itunes:image href="https://orcakuzai-lab.github.io/commute-podcast-feed/cover_v2.png"/>
     <item>
-      <title>算力利润池从参数竞赛向物理层交付迁移｜12/22 晚间</title>
+      <title>美债破5%重塑全球定价锚：AI转入Agent能效深水区与亚太科技筹码出清｜12/22 晚间</title>
       <guid isPermaLink="false">ep-2026-12-22-evening</guid>
-      <pubDate>Tue, 22 Dec 2026 16:22:28 +0800</pubDate>
-      <description><![CDATA[<p><b>本期核心主线</b>：在算力需求爆发与巨头自由现金流承压的双重约束下，产业链利润池正从“模型参数竞赛”向掌握物理基础设施定价权的“物理层交付能力”剧烈迁移。</p>
-<p><b>节目要点</b>：</p>
-<ul><li>Anthropic官方论文证实AL4阶段实质落地，内部AI Agent支出暴增百倍且代码产出达四年均值150倍，揭示数据中心东西向流量激增与功耗陡峭化的物理代价。</li><li>Guggenheim分析师Siméon Siegel以LULU单店客流跌破2019年均值63%的实地数据，佐证AI推荐系统对用户心智的分流及实体零售利润池枯竭。</li><li>SemiAnalysis推演OpenAI自研芯片Jalapeño在AgentX测试中每瓦性能达英伟达Vera Rubin架构17倍，印证算力瓶颈正从绝对堆叠转向极致能效比。</li><li>YouTube博主Ace拆解四大科技巨头现金流真相，指出Meta与Google自由现金流被天量Capex吞噬，而微软靠Azure企业级变现稳住阵脚。</li><li>X平台博主Beth Kindig明确点名2027年AI网络交换与CoWoS先进封装为核心卡脖子节点，强调掌握底层指令集与交换芯片的公司将攫取最厚利润。</li><li>宏观配置分歧剧烈，Lyn Alden看多比特币以对冲法币贬值，而Tom Lee旗下以太坊金库公司在达成5%总供应量持仓目标后停止买入。</li></ul>
-<p><b>本期核心标的</b>：AVGO、TSM、VST、QQQ、XHB、LULU</p>]]></description>
-      <content:encoded><![CDATA[<p><b>本期核心主线</b>：在算力需求爆发与巨头自由现金流承压的双重约束下，产业链利润池正从“模型参数竞赛”向掌握物理基础设施定价权的“物理层交付能力”剧烈迁移。</p>
-<p><b>节目要点</b>：</p>
-<ul><li>Anthropic官方论文证实AL4阶段实质落地，内部AI Agent支出暴增百倍且代码产出达四年均值150倍，揭示数据中心东西向流量激增与功耗陡峭化的物理代价。</li><li>Guggenheim分析师Siméon Siegel以LULU单店客流跌破2019年均值63%的实地数据，佐证AI推荐系统对用户心智的分流及实体零售利润池枯竭。</li><li>SemiAnalysis推演OpenAI自研芯片Jalapeño在AgentX测试中每瓦性能达英伟达Vera Rubin架构17倍，印证算力瓶颈正从绝对堆叠转向极致能效比。</li><li>YouTube博主Ace拆解四大科技巨头现金流真相，指出Meta与Google自由现金流被天量Capex吞噬，而微软靠Azure企业级变现稳住阵脚。</li><li>X平台博主Beth Kindig明确点名2027年AI网络交换与CoWoS先进封装为核心卡脖子节点，强调掌握底层指令集与交换芯片的公司将攫取最厚利润。</li><li>宏观配置分歧剧烈，Lyn Alden看多比特币以对冲法币贬值，而Tom Lee旗下以太坊金库公司在达成5%总供应量持仓目标后停止买入。</li></ul>
-<p><b>本期核心标的</b>：AVGO、TSM、VST、QQQ、XHB、LULU</p>]]></content:encoded>
-      <itunes:summary>• 本期核心主线：在算力需求爆发与巨头自由现金流承压的双重约束下，产业链利润池正从“模型参数竞赛”向掌握物理基础设施定价权的“物理层交付能力”剧烈迁移。
-• 节目要点：
-1. Anthropic官方论文证实AL4阶段实质落地，内部AI Agent支出暴增百倍且代码产出达四年均值150倍，揭示数据中心东西向流量激增与功耗陡峭化的物理代价。
-2. Guggenheim分析师Siméon Siegel以LULU单店客流跌破2019年均值63%的实地数据，佐证AI推荐系统对用户心智的分流及实体零售利润池枯竭。
-3. SemiAnalysis推演OpenAI自研芯片Jalapeño在AgentX测试中每瓦性能达英伟达Vera Rubin架构17倍，印证算力瓶颈正从绝对堆叠转向极致能效比。
-4. YouTube博主Ace拆解四大科技巨头现金流真相，指出Meta与Google自由现金流被天量Capex吞噬，而微软靠Azure企业级变现稳住阵脚。
-5. X平台博主Beth Kindig明确点名2027年AI网络交换与CoWoS先进封装为核心卡脖子节点，强调掌握底层指令集与交换芯片的公司将攫取最厚利润。
-6. 宏观配置分歧剧烈，Lyn Alden看多比特币以对冲法币贬值，而Tom Lee旗下以太坊金库公司在达成5%总供应量持仓目标后停止买入。
-• 本期核心标的：AVGO、TSM、VST、QQQ、XHB、LULU</itunes:summary>
-      <enclosure url="https://github.com/orcakuzai-lab/commute-podcast-feed/releases/download/ep-2026-12-22-evening/commute_2026-12-22_evening.mp3" length="6632300" type="audio/mpeg"/>
-      <itunes:duration>828</itunes:duration>
+      <pubDate>Tue, 22 Dec 2026 20:01:52 +0800</pubDate>
+      <description><![CDATA[<p>===</p>]]></description>
+      <content:encoded><![CDATA[<p>===</p>]]></content:encoded>
+      <itunes:summary>===</itunes:summary>
+      <enclosure url="https://github.com/orcakuzai-lab/commute-podcast-feed/releases/download/ep-2026-12-22-evening/commute_2026-12-22_evening.mp3" length="3681644" type="audio/mpeg"/>
+      <itunes:duration>460</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
