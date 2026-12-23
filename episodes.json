@@ -1,5 +1,19 @@
 [
   {
+    "guid": "ep-2026-12-23-evening",
+    "title": "高利率锚定下AI五层蛋糕利润重分配与避险传导｜12/23 晚间",
+    "pub_date": "Wed, 23 Dec 2026 19:43:06 +0800",
+    "date_bj": "2026-12-23 19:43",
+    "mp3_url": "https://github.com/orcakuzai-lab/commute-podcast-feed/releases/download/ep-2026-12-23-evening/commute_2026-12-23_evening.mp3",
+    "size": 8207852,
+    "duration_sec": 1025,
+    "duration_str": "17:05",
+    "notes": "- **本期核心主线**：5.01%高利率锚定下的AI五层蛋糕利润重分配，以及它顺着跨洋产业链传导出的避险涟漪。\n- **宏观跷跷板与COMEX库存**：长端美债破5%、短端同步上行且美元走强，形成鹰派无风险利率抽水机，压制加密与高Beta半导体；金银逆势上涨源于地缘科技封锁带来的主权避险溢价，及白银COMEX库存连续五日大幅流出366.40吨形成的现货紧平衡支撑。\n- **美股与AI五层蛋糕**：资金在黄仁勋AI五层蛋糕内部进行价值重排，砍第二层通用芯片（英伟达跌）买第一层能源（Constellation涨）及第三至五层云厂与应用（亚马逊、Meta涨）；SemiAnalysis指出OpenAI新模型绕过CUDA护城河提升AMD性价比，Beth Kindig引用Anthropic数据证实Agent工作量激增利好云巨头，Joseph Carlson看空Intuit因AI替代工作流，Bill Ackman与Tom Lee等多空观点在Uber及加密资产底层假设上激烈交锋。\n- **亚太日韩与A股联动**：隔夜费城半导体重挫拖累日经与韩股收跌，但恒生指数逆势收涨显示外资在亚太内部再平衡；A股全天缩量收跌，尾盘华泰柏瑞沪深三百等宽基ETF脉冲式放量托底，资金退守银行与红利等高股息板块，呈现极致的高低切与大小盘剪刀差。\n- **本期核心标的**：NVDA, AMD, AVGO, CEG, AMZN, META, GOOGL, MSFT",
+    "chart_url": "https://orcakuzai-lab.github.io/commute-podcast-feed/charts/chart_2026-12-23_evening.png",
+    "chart_title": "高利率锚定下AI五层蛋糕利润重分配与避险传导",
+    "chart_insight": "当日最强：谷歌GOOG（+2.66%） ｜ 当日最弱：费城半导体ETF（-5.47%）"
+  },
+  {
     "guid": "ep-2026-12-23-morning",
     "title": "五厘美债叠加芯片管制冲击，全球资金弃硬切软的大轮动｜12/23 早间",
     "pub_date": "Wed, 23 Dec 2026 09:53:58 +0800",
