@@ -1,5 +1,19 @@
 [
   {
+    "guid": "ep-2026-12-24-morning",
+    "title": "美债破五重塑AI估值，资金从硬件向应用迁徙｜12/24 早间",
+    "pub_date": "Thu, 24 Dec 2026 08:42:07 +0800",
+    "date_bj": "2026-12-24 08:42",
+    "mp3_url": "https://github.com/orcakuzai-lab/commute-podcast-feed/releases/download/ep-2026-12-24-morning/commute_2026-12-24_morning.mp3",
+    "size": 8446508,
+    "duration_sec": 1055,
+    "duration_str": "17:35",
+    "notes": "- **本期核心主线**：长端美债利率站上5%构成坚硬重力场，倒逼全球资金在AI产业链内部进行从硬件制造层向软件应用层及高现金流资产的深度重估与迁徙。\n- **宏观跷跷板与COMEX库存**：核心PCE同比升至3.4%推高加息预期，美元与长端美债收益率同步走强压制加密资产短期表现；但COMEX白银库存单日骤减80.9吨引发实物挤仓逻辑，叠加财政信用溢价上升，驱动贵金属逆势独立走强。\n- **美股与AI五层蛋糕**：SemiAnalysis报告指出GPT-Ada可绕过CUDA生态，导致芯片层（英伟达）软件溢价被模型层技术稀释，资金转向受益算力成本下降的基础设施层（谷歌）与应用层；Beth Kindig警示HBM4产能置换比恶化将加剧DRAM短缺，巩固存储环节定价权；Michael Burry清仓NVDA看涨期权预警2027年泡沫，Jeremy则基于新屋销售数据纠偏（实际56.2万户远低于预期）做多利率回落后的房地产复苏。\n- **亚太日韩与A股联动**：日韩股市因隔夜费城半导体重挫及日元走弱而回调，验证半导体出口对美债利率的敏感性；A股在缩量环境下呈现极致分化，国家队宽基ETF护盘支撑沪深300，资金从高弹性双创板块流向银行、红利及受COMEX白银大涨提振的黄金资源板块。\n- **本期核心标的**：NVDA, AMD, GOOGL, KWEB, FXI, 华泰柏瑞沪深300ETF, COMEX白银, WTI原油",
+    "chart_url": "https://orcakuzai-lab.github.io/commute-podcast-feed/charts/chart_2026-12-24_morning.png",
+    "chart_title": "美债破五重塑AI估值，资金从硬件向应用迁徙",
+    "chart_insight": "当日最强：COMEX白银期货（+2.97%） ｜ 当日最弱：费城半导体ETF（-2.98%）"
+  },
+  {
     "guid": "ep-2026-12-23-evening",
     "title": "高利率锚定下AI五层蛋糕利润重分配与避险传导｜12/23 晚间",
     "pub_date": "Wed, 23 Dec 2026 19:43:06 +0800",
