@@ -1,5 +1,19 @@
 [
   {
+    "guid": "ep-2026-12-29-evening",
+    "title": "美债尾部对冲传导AI信用与多邻国护城河重估｜12/29 晚间",
+    "pub_date": "Tue, 29 Dec 2026 19:30:05 +0800",
+    "date_bj": "2026-12-29 19:30",
+    "mp3_url": "https://github.com/orcakuzai-lab/commute-podcast-feed/releases/download/ep-2026-12-29-evening/commute_2026-12-29_evening.mp3",
+    "size": 7723628,
+    "duration_sec": 965,
+    "duration_str": "16:05",
+    "notes": "- **本期核心主线**：在5%美债利率重力场下，从美债期权尾部风险传导至AI算力融资成本，再到应用层SaaS护城河消解与非对称赔率重新称重。\n- **宏观跷跷板速览**：日本央行加息落地后日元不涨反跌触发套息回补，美元指数五日微升而人民币逆势升值缓冲外资压力；黄金五日微跌且官方库存缩减，白银因COMEX库存锐减242吨呈现强逼空属性，加密资产在长债高息下继续失血。\n- **美股 AI 与伯克希尔价值股**：TradesMax的Ken与彭博Ed Bolingbroke指出美债蝶式期权异动警示AI算力租赁融资成本风险，CoreWeave项目隔离融资不同于微软谷歌自有现金流扩建；Joseph Carlson清仓Adobe/Intuit转向Meta/亚马逊，Financial Education的Jeremy关注CRM/NFLX税损收割窗口，伯克希尔框架下美国运通凭借高端闭环与回购提供无风险利率之上的增长期权。\n- **亚太日韩与A股速览**：日经受日元贬值利好上涨，韩股因半导体超跌修复走强；A股成交缩至地量，创业板做市商制度落地，被动资金通过沪深300等宽基ETF托底，存量资金向低位半导体军工与高位红利银行白酒进行高低切换。\n- **单公司深度解剖（多邻国 DUOL）**：护城河在于用户行为数据飞轮与游戏化转换成本，但面临通用多模态AI实时语音Agent的范式颠覆风险；创始人Luis von Ahn具备顶级产品直觉但存在路径依赖，需警惕Max订阅渗透率不及预期侵蚀高毛利；阿里·基辅框架下当前15倍P/S透支部分预期，上行空间60%-85%对下行35%-45%，盈亏比约1.7:1未达重仓红线，建议作为波动仓观察或小仓位卖PUT等待估值回落。\n- **本期核心标的**：DUOL, AXP, V, MA, CRM, NFLX, META, AMZN",
+    "chart_url": "https://orcakuzai-lab.github.io/commute-podcast-feed/charts/chart_2026-12-29_evening.png",
+    "chart_title": "跨资产与亚太欧美核心标的表现分化",
+    "chart_insight": "白银受近5报告日库存锐减242吨支撑单日劲升2.47%；日银加息落地后日韩股市反弹，但存储芯片与加密资产仍受高利率压制。"
+  },
+  {
     "guid": "ep-2026-12-29-morning",
     "title": "英伟达风暴眼解剖与伯克希尔现金堡垒深度价值评估｜12/29 早间",
     "pub_date": "Tue, 29 Dec 2026 11:00:40 +0800",
