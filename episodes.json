@@ -1,5 +1,19 @@
 [
   {
+    "guid": "ep-2026-12-30-evening",
+    "title": "高息重力下的太空垂直整合与RocketLab估值解剖｜12/30 晚间",
+    "pub_date": "Wed, 30 Dec 2026 02:23:17 +0800",
+    "date_bj": "2026-12-30 02:23",
+    "mp3_url": "https://github.com/orcakuzai-lab/commute-podcast-feed/releases/download/ep-2026-12-30-evening/commute_2026-12-30_evening.mp3",
+    "size": 7745324,
+    "duration_sec": 968,
+    "duration_str": "16:08",
+    "notes": "- **本期核心主线**：以5.07%十年期美债为全场重力源，解析高息环境下AI产业链的周期假象与商业太空赛道的真实护城河。\n- **宏观跷跷板速览**：美元走强压制无息资产，黄金近五日跌1.99%且库存持续流出，比特币受高实际利率压制近五日跌2.67%，人民币在跨年维稳信号下走出独立强势。\n- **美股科技与价值股观察**：引用Couch Investor观点警示芯片股低市盈率可能是周期顶部假象，对比Yandex地缘风险重置估值；Money or Life指出卫星应用公司折旧掩盖真实毛利，强调掌握入轨运力的上游定价权。\n- **亚太日韩与A股速览**：央行明确优化汇金类平准基金功能保障跨年流动性，宽基ETF温和放量托底，资金在银行红利新高与低位科技脉冲间进行存量高低切换。\n- **单公司深度解剖（Rocket Lab, RKLB）**：凭借Electron小型发射准垄断及Neutron中型火箭预期构建工程与合规壁垒，但38.8倍市销率已透支乐观预期，盈亏比仅1.1:1，建议等待估值回落或利用期权策略分批建仓，警惕关键人风险与SpaceX降维挤压。\n- **本期核心标的**：RKLB, NVDA, KO, PL, BKSY, ICEYE, 沪深300ETF, 半导体ETF",
+    "chart_url": "https://orcakuzai-lab.github.io/commute-podcast-feed/charts/chart_2026-12-30_evening.png",
+    "chart_title": "高息重力下AI五层蛋糕与跨资产表现分化",
+    "chart_insight": "芯片存储层(MU/SOXX)近5日深度回调印证周期波动敏感度，而AI能源硬上限(CEG)与A股高股息银行展现极强防御韧性。"
+  },
+  {
     "guid": "ep-2026-12-29-evening",
     "title": "美债尾部对冲传导AI信用与多邻国护城河重估｜12/29 晚间",
     "pub_date": "Tue, 29 Dec 2026 19:30:05 +0800",
