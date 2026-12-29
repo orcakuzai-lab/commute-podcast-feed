@@ -1,5 +1,19 @@
 [
   {
+    "guid": "ep-2026-12-29-morning",
+    "title": "英伟达风暴眼解剖与伯克希尔现金堡垒深度价值评估｜12/29 早间",
+    "pub_date": "Tue, 29 Dec 2026 11:00:40 +0800",
+    "date_bj": "2026-12-29 11:00",
+    "mp3_url": "https://github.com/orcakuzai-lab/commute-podcast-feed/releases/download/ep-2026-12-29-morning/commute_2026-12-29_morning.mp3",
+    "size": 7294508,
+    "duration_sec": 911,
+    "duration_str": "15:11",
+    "notes": "- **本期核心主线**：美国11月AI资本品进口创纪录逆差撞上《2026出口管制现代化法案》生效倒计时，引发宏观因果链重构与个股估值重审\n- **宏观跷跷板速览**：美元指数因资本回流对冲贸易逆差而持平微升，十年期美债收益率升至5.04%定锚，黄金COMEX库存单日减2吨但近五日累计微降，加密资产单日回吐但近五日仍涨\n- **美股 AI 与伯克希尔价值股**：AI五层蛋糕在法案倒计时下出现新分化，高盛看云厂CapEx托底而BCA视地缘为噪音；Tom Nash看多英伟达但远期PE数据有误，伯克希尔现金储备创3200亿美元纪录堆叠短债吃无风险收益\n- **亚太日韩与A股速览**：日韩半导体受费城半导体ETF超跌带动技术性反攻，A股呈现缩量磨底格局，国家队通过沪深三百等宽基ETF托底而非强拉，风格未反转仅为超跌修复\n- **单公司深度解剖（英伟达 NVDA）**：护城河在于CUDA生态转换成本及系统级定价权，但面临博通ASIC与AMD推理份额稀释风险；阿里·基辅框架显示当前价格已透支FY27高增预期，上行空间30%-45%对应下行25%-35%，盈亏比不足2:1，实盘建议放入观察池严禁追高，回落至120-125美元再分批配置\n- **本期核心标的**：NVDA, BRK.B, QQQ, SOXX, KWEB, FXI, HSI, EPD",
+    "chart_url": "https://orcakuzai-lab.github.io/commute-podcast-feed/charts/chart_2026-12-29_morning.png",
+    "chart_title": "英伟达风暴眼解剖与伯克希尔现金堡垒深度价值评估",
+    "chart_insight": "当日最强：COMEX白银期货（+2.04%） ｜ 当日最弱：海外中概互联ETF（-2.35%）"
+  },
+  {
     "guid": "ep-2026-12-28-evening",
     "title": "地缘突袭与信贷收紧下的算力瓶颈及Coherent深度解剖｜12/28 晚间",
     "pub_date": "Mon, 28 Dec 2026 19:45:20 +0800",
